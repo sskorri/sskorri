@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="./image.jpg" alt="Claude Connoisseur" style="width: 100%; height:400px; object-fit: cover; object-position: center;">
-</p>
-
-# 💫 About Me:
-I'm skorri<br>I focus on:<br>• Systems software<br>• Performance engineering<br>• Security research<br>• Embededed Systems<br>You get the point.
-
-
 # 💻 Tech Stack:
 <table>
   <tr>
@@ -27,6 +19,9 @@ I'm skorri<br>I focus on:<br>• Systems software<br>• Performance engineering
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sskorri&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=sskorri&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sskorri&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+<p align="center">
+  <img src="./image.jpg" alt="Claude Connoisseur" style="width: 100%; height:400px; object-fit: cover; object-position: center;">
+</p>
